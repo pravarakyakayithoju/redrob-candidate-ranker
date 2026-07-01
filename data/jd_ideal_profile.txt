@@ -1,0 +1,23 @@
+Senior AI/ML engineer owning the intelligence layer (ranking, retrieval, matching)
+of a recruiting product. 6-8 years total experience, of which 4-5 years are in
+applied ML/AI roles at product companies, not pure IT services or research-only labs.
+
+Has shipped at least one end-to-end ranking, search, or recommendation system to
+real users at meaningful scale in production -- not a tutorial or a demo. Comfortable
+with production embeddings-based retrieval (sentence-transformers, OpenAI embeddings,
+BGE, E5), vector databases or hybrid search infrastructure (Pinecone, Weaviate,
+Qdrant, Milvus, OpenSearch, Elasticsearch, FAISS), strong Python, and evaluation
+frameworks for ranking systems (NDCG, MRR, MAP, offline-to-online correlation, A/B
+testing). Understood retrieval and ranking before it became fashionable with LLMs,
+not someone whose only AI experience is a recent LangChain-to-OpenAI wrapper project.
+
+Still writes production code regularly, has not drifted purely into architecture or
+management. Has strong opinions on hybrid vs dense retrieval, offline vs online
+evaluation, and when to fine-tune vs prompt an LLM, grounded in systems they actually
+built. Comfortable being scrappy: willing to ship an imperfect ranker in a week to
+learn from real users rather than over-engineering upfront.
+
+Not a title-chaser jumping companies every 1.5 years, not a pure framework-tutorial
+enthusiast, not exclusively a computer-vision/speech/robotics specialist without
+NLP or information-retrieval exposure, not someone whose entire career has been
+inside consulting/IT-services firms with no product-company experience.
